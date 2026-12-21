@@ -83,3 +83,13 @@ footer{border-top:3px solid transparent;border-image:linear-gradient(90deg,#ff3d
 /* logo wordmark fix: one line, icon + full text */
 .logo .wm{display:block;flex-direction:row;white-space:nowrap;line-height:1}
 .logo{flex-shrink:0;white-space:nowrap}
+
+/* logo one line + mobile menu fix */
+.logo .wm{display:block;flex-direction:row;white-space:nowrap;line-height:1}
+.logo{flex-shrink:0;white-space:nowrap}
+@media(max-width:860px){.dd>div{background:transparent}.dd>div a{color:#fff}.dd>div .ib{flex:none}}
+
+/* logo: tighter gap, bigger size */
+.logo{gap:5px}.lg{height:46px}.wm{font-size:29px}
+@media(max-width:860px){.logo{gap:4px}.lg{height:40px}.wm{font-size:25px}}
+@media(max-width:380px){.lg{height:34px}.wm{font-size:22px}}
