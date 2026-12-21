@@ -80,3 +80,6 @@ footer{border-top:3px solid transparent;border-image:linear-gradient(90deg,#ff3d
 .vp .ib,.sg .ib{box-shadow:0 0 30px #ff6a0066}
 @media(max-width:860px){.menu{background:#111;border-bottom:1px solid #ffffff1a}.dd>div a{color:#fff}.dd>div a:hover{background:#ffffff14}.dd>div .all{color:#ffc107}.lg{height:32px}.wm{font-size:21px}}
 @media(max-width:560px){.flogo img{width:150px}}
+/* logo wordmark fix: one line, icon + full text */
+.logo .wm{display:block;flex-direction:row;white-space:nowrap;line-height:1}
+.logo{flex-shrink:0;white-space:nowrap}
